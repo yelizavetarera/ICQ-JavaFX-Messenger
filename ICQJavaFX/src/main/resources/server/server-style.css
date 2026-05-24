@@ -1,0 +1,100 @@
+.root {
+    -fx-background-color: #111019;
+    -fx-font-family: "Segoe UI";
+}
+
+.server-title {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.server-subtitle {
+    -fx-text-fill: #8f8a9e;
+    -fx-font-size: 13px;
+}
+
+.server-header {
+    -fx-background-color: #171620;
+    -fx-background-radius: 18;
+    -fx-border-color: #282636;
+    -fx-border-radius: 18;
+}
+
+.server-status {
+    -fx-text-fill: #34d399;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.server-section {
+    -fx-background-color: #171620;
+    -fx-background-radius: 18;
+    -fx-border-color: #282636;
+    -fx-border-radius: 18;
+}
+
+.section-small-title {
+    -fx-text-fill: #7c7788;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-letter-spacing: 1.2px;
+}
+
+.server-list {
+    -fx-background-color: transparent;
+    -fx-control-inner-background: #171620;
+    -fx-border-color: transparent;
+}
+
+.server-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #d8d3e6;
+    -fx-padding: 10 12;
+    -fx-font-size: 13px;
+}
+
+.server-list .list-cell:selected {
+    -fx-background-color: #2b2145;
+    -fx-background-radius: 12;
+}
+
+.server-list .list-cell:hover {
+    -fx-background-color: #1f1d2b;
+    -fx-background-radius: 12;
+}
+
+.logs-list .list-cell {
+    -fx-font-family: "Consolas";
+    -fx-font-size: 13px;
+}
+
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 8;
+}
+
+.scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #2f2a3f;
+    -fx-background-radius: 10;
+}
+
+.scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #4b3f66;
+}
+
+.scroll-bar:vertical .increment-button,
+.scroll-bar:vertical .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.scroll-bar:vertical .increment-arrow,
+.scroll-bar:vertical .decrement-arrow {
+    -fx-shape: "";
+    -fx-padding: 0;
+}
